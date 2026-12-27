@@ -45,7 +45,7 @@ desktop widgets such as the usbee GNOME Shell extension use.
 
 # The cargo BuildSystem is not used because Leap 16.1 does not have it
 %build
-%{cargo_build} --locked --features dbus
+%{cargo_build} --locked --features dbus,drm
 
 %install
 install -Dpm0755 -t %{buildroot}%{_bindir} target/release/usbeehive target/release/usbeehived
@@ -57,7 +57,7 @@ sed -e '1,/^$/d' -e '/^# Adjust to wherever/,/^#     ->/d' \
 chmod 0644 %{buildroot}%{_userunitdir}/usbeehived.service
 
 %check
-%{cargo_test} --locked --features dbus
+%{cargo_test} --locked --features dbus,drm
 
 %post
 %systemd_user_post usbeehived.service

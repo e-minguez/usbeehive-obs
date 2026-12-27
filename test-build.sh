@@ -23,7 +23,7 @@ build_pid=$!
   mkdir -p /tmp/rpm
   rpmbuild -bp $defs /spec/usbeehive.spec
   cd /tmp/rpm/BUILD/usbeehive-*/usbeehive-*/
-  eval \"\$(rpm $defs --eval '%{cargo_test} --locked --features dbus')\"" >build/check.log 2>&1 &
+  eval \"\$(rpm $defs --eval '%{cargo_test} --locked --features dbus,drm')\"" >build/check.log 2>&1 &
 check_pid=$!
 
 rc=0

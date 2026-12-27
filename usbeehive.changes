@@ -1,4 +1,9 @@
 -------------------------------------------------------------------
+Sun Dec 27 09:15:24 UTC 2026 - eminguez
+
+- Enable the drm feature to show the live mode of monitors
+
+-------------------------------------------------------------------
 Sun Dec 27 08:22:59 UTC 2026 - eminguez
 
 - Package 0.15.0 for Leap 16.1, based on home:mia/usbeehive
