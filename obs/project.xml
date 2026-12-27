@@ -1,0 +1,9 @@
+<project name="@PROJECT@">
+  <title>usbeehive</title>
+  <description>usbeehive (https://github.com/abrauchli/usbeehive) shows what each USB device, port and cable can do. Based on the package in home:mia.</description>
+  <person userid="@USER@" role="maintainer"/>
+  <repository name="16.1">
+    <path project="openSUSE:Leap:16.1" repository="standard"/>
+    <arch>x86_64</arch>
+  </repository>
+</project>
